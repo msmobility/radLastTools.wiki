@@ -1,5 +1,4 @@
-Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung der Zustellung. Das analytische Modell 
-
+Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung der Zustellung. Ziel des analytische Modells ist es, erste Anhaltspunkte zu geben unter welchen Umständen eine (teilweise) Zustellung mit Lastenrädern rentabel ist. 
 Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem werden Pakete anhand ihres Volumens einer der vier Paketklassen XS, S, M und L zugeordnet. Das Modell definiert nun fünf Zustellungsmodi mit Hilfe welcher eine Zone beliefert werden kann:
 
 * Modus 1: Reine LKW Zustellung
@@ -8,7 +7,7 @@ Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem we
 * Modus 4: Lastenrad für XS, S und M; LKW für L
 * Modus 5: Reine Lastenrad Zustellung  
 
-  Für jede Zone, welche von einem Verteilzentrum beliefert wird, ermittelt das Modell basierend auf eine
+Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Modell die Kosten eines jeden Zustellungsmodus und wählt dann die kostengünstigste Option. Dafür benötigt das Tool Informationen zu den Zonen, Verteilzentren sowie der Paketnachfrage. 
 
 
 
