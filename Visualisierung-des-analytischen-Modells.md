@@ -5,7 +5,7 @@ Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung de
 <br>
 
 <center>
-<img align="middle" src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/navigation.png" width="500">
+<img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/navigation.png" width="500">
 </center>
 
 <br>
