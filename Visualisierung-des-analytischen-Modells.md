@@ -18,7 +18,7 @@ Ziel des analytische Modells ist es erste Anhaltspunkte dafür zu geben, unter w
 * Modus 4: Lastenrad für XS, S und M; LKW für L
 * Modus 5: Reine Lastenrad Zustellung  
 
-Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Modell die Kosten des jeweiligen Zustellungsmodus und wählt dann die kostengünstigste Option. Dafür benötigt das Tool Informationen über die Kostenparameter, den Zonen, Verteilzentren sowie der Paketnachfrage. Erstere können im Bereich der roten Box angepasst werden: 
+Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Modell die Kosten des jeweiligen Zustellungsmodus und wählt dann die kostengünstigste Option. Dafür benötigt das Tool Informationen zu den Kostenparametern, den Zonen, den Verteilzentren sowie zur Paketnachfrage. Erstere können im Bereich der roten Box angepasst werden: 
 
 <br>
 
