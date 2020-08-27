@@ -29,3 +29,12 @@ Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Mod
 <br>
 
 Sobald die Kostenparameter eingestellt wurden, klicken Sie bitte auf "Aktualisieren", um die optimalen Zustellungsmodi zu ermitteln. Nach wenigen Sekunden Berechnungszeit zeigt das Tool die neuen Zustellungsmodi sowie weitere Statistiken zu Kosten, Transportträgern, Nachfrage und Stau in den jeweiligen Reitern:
+
+<br>
+
+<p align="center">
+<img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/reiter.png" width="700">
+</p>
+
+<br>
+
