@@ -1,4 +1,4 @@
-## Einführung zum Modell
+# Einführung zum Modell
 
 Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung der Zustellung. Um zu diesem Bereich des Tools zu gelangen, wählen Sie bitte den Reiter "Optimierung der Zustellung" am linken Rand des Bildschirms:
 
@@ -40,7 +40,7 @@ Sobald die Kostenparameter eingestellt wurden, klicken Sie bitte auf "Aktualisie
 
 Zum Start werden die Inputdaten geladen, welche sich in "radLastTools/mode_choice_visualizer/input/" befinden. Im Fall der aktuellen Implementierung sind das Beispieldaten für München. **Das Tool kann jedoch genauso für andere Gebiete benutzt werden,** indem der Nutzer Inputdaten zu den Zonen, Verteilzentren sowie der Paketnachfrage mittels Datei-Upload hochlädt.
 
-## Datei-Upload
+# Datei-Upload
 
 Das analytische Modell benötigt die folgenden Inputdateien, um die Berechnungen durchführen zu können:
 * "area.csv" enthält den Flächeninhalt einer jeden Zone
