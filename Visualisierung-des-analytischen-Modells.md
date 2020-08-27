@@ -42,17 +42,19 @@ Zum Start werden die Inputdaten geladen, welche sich in "radLastTools/mode_choic
 
 ## Datei-Upload
 
+Das analytische Modell benötigt die folgenden Inputdateien, um die Berechnungen durchführen zu können:
+* "area.csv" enthält den Flächeninhalt einer jeden Zone
+* "distributionCenters.csv" enthält Informationen zu den Verteilzentren
+* "congestion.csv": enthält den Staufaktor einer jeden Zone
+* "dxs.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse XS
+* "ds.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse S
+* "dm.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse M
+* "dl.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse L
+* "zones.zip" enthält die Shapefiles welche die räumliche Aufteilung des Gebiets in Zonen beschreibt
+
 Um die nutzerspezifischen Inputdateien hochzuladen, klicken Sie bitte im folgenden Reiter auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
 
 
 Daraufhin klicken Sie bitte auf "Upload bestätigen". Das Tool wird die Dateien prüfen und Ihnen sofort eine Rückmeldung geben. Liegen die Dateien im benötigten Format vor, erscheint die Meldung "Inputdateien konsistent". Wenn Sie nun im Reiter "Optimierung der Zustellung" erneut auf "Aktualisieren" klicken, wird die Ermittlung der Zustellungsmodi für die hochgeladenen Inputdateien durchgeführt.
 
-Um vom Tool verarbeitet werden zu können, müssen die Dateien in bestimmten Formaten vorliegen und korrekt benannt werden. Die korrekten Dateinamen sind:
-* "area.csv": Flächenangaben der Zonen
-* "distributionCenters.csv": Informationen zu den Verteilzentren
-* "congestion.csv": Staufaktoren der Zonen
-* "dxs.csv": Paketdichten pro Zonen und Verteilzentrum für XS
-* "ds.csv": Paketdichten pro Zonen und Verteilzentrum für S
-* "dm.csv": Paketdichten pro Zonen und Verteilzentrum für M
-* "dL.csv": Paketdichten pro Zonen und Verteilzentrum für L
-* "zones.zip": Shapefile der Zonen
+Die räumliche Aufteilung des Gebiets in Zonen geschieht mit Hilfe von Shapefiles
