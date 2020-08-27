@@ -17,4 +17,4 @@ Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Mod
 
 
 
-![size=200](https://github.com/msmobility/radLastTools/blob/master/wiki_images/test.png)
+![](https://github.com/msmobility/radLastTools/blob/master/wiki_images/test.png = 50x50)
