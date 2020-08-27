@@ -41,3 +41,18 @@ Sobald die Kostenparameter eingestellt wurden, klicken Sie bitte auf "Aktualisie
 Zum Start werden die Inputdaten geladen, welche sich in "radLastTools/mode_choice_visualizer/input/" befinden. Im Fall der aktuellen Implementierung sind das Beispieldaten für München. **Das Tool kann jedoch genauso für andere Gebiete benutzt werden,** indem der Nutzer Inputdaten zu den Zonen, Verteilzentren sowie der Paketnachfrage mittels Datei-Upload hochlädt.
 
 ## Datei-Upload
+
+Um die nutzerspezifischen Inputdateien hochzuladen, klicken Sie bitte im folgenden Reiter auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
+
+
+Daraufhin klicken Sie bitte auf "Upload bestätigen". Das Tool wird die Dateien prüfen und Ihnen sofort eine Rückmeldung geben. Liegen die Dateien im benötigten Format vor, erscheint die Meldung "Inputdateien konsistent". Wenn Sie nun im Reiter "Optimierung der Zustellung" erneut auf "Aktualisieren" klicken, wird die Ermittlung der Zustellungsmodi für die hochgeladenen Inputdateien durchgeführt.
+
+Um vom Tool verarbeitet werden zu können, müssen die Dateien in bestimmten Formaten vorliegen und korrekt benannt werden. Die korrekten Dateinamen sind:
+* "area.csv": Flächenangaben der Zonen
+* "distributionCenters.csv": Informationen zu den Verteilzentren
+* "congestion.csv": Staufaktoren der Zonen
+* "dxs.csv": Paketdichten pro Zonen und Verteilzentrum für XS
+* "ds.csv": Paketdichten pro Zonen und Verteilzentrum für S
+* "dm.csv": Paketdichten pro Zonen und Verteilzentrum für M
+* "dL.csv": Paketdichten pro Zonen und Verteilzentrum für L
+* "zones.zip": Shapefile der Zonen
