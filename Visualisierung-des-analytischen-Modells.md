@@ -52,9 +52,13 @@ Das analytische Modell benötigt die folgenden Inputdateien, um die Berechnungen
 * "dl.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse L
 * "zones.zip" enthält die Shapefiles welche die räumliche Aufteilung des Gebiets in Zonen beschreibt
 
+### Upload Vorgang
+
 Um die nutzerspezifischen Inputdateien hochzuladen, klicken Sie bitte im folgenden Reiter auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
 
 
 Daraufhin klicken Sie bitte auf "Upload bestätigen". Das Tool wird die Dateien prüfen und Ihnen sofort eine Rückmeldung geben. Liegen die Dateien im benötigten Format vor, erscheint die Meldung "Inputdateien konsistent". Wenn Sie nun im Reiter "Optimierung der Zustellung" erneut auf "Aktualisieren" klicken, wird die Ermittlung der Zustellungsmodi für die hochgeladenen Inputdateien durchgeführt.
+
+### Dateiformate
 
 Die räumliche Aufteilung des Gebiets in Zonen geschieht mit Hilfe von Shapefiles
