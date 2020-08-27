@@ -3,9 +3,11 @@
 Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung der Zustellung. Um zu diesem Bereich des Tools zu gelangen, wählen Sie bitte den Reiter "Optimierung der Zustellung" am linken Rand des Bildschirms:
 
 <br>
+
 <center>
 <img align="middle" src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/navigation.png" width="500">
 </center>
+
 <br>
 <br>
 
