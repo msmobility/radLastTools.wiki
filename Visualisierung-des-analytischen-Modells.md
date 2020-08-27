@@ -2,10 +2,8 @@
 
 Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung der Zustellung. Um zu diesem Bereich des Tools zu gelangen, wählen Sie bitte den Reiter "Optimierung der Zustellung" am linken Rand des Bildschirms:
 <br>
-
 <img align="middle" src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/navigation.png" width="500">
-
-
+<br>
 Ziel des analytische Modells ist es, erste Anhaltspunkte dafür zu geben, unter welchen Umständen eine (teilweise) Zustellung mit Lastenrädern rentabel ist. Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem werden Pakete anhand ihres Volumens einer der vier Paketklassen XS, S, M und L zugeordnet. Das Modell definiert nun fünf Zustellungsmodi mit Hilfe derer eine Zone beliefert werden kann:
 
 * Modus 1: Reine LKW Zustellung
