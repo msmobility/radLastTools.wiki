@@ -9,7 +9,7 @@ Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem we
 * Modus 4: Lastenrad für XS, S und M; LKW für L
 * Modus 5: Reine Lastenrad Zustellung  
 
-Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Modell die Kosten eines jeden Zustellungsmodus und wählt dann die kostengünstigste Option. Dafür benötigt das Tool Informationen zu den Zonen, Verteilzentren sowie der Paketnachfrage. 
+Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Modell die Kosten des jeweiligen Zustellungsmodus und wählt dann die kostengünstigste Option. Dafür benötigt das Tool Informationen zu den Zonen, Verteilzentren sowie der Paketnachfrage. 
 
 
 
@@ -17,4 +17,4 @@ Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Mod
 
 
 
-![](https://github.com/msmobility/radLastTools/blob/master/wiki_images/test.png)
+![size=200](https://github.com/msmobility/radLastTools/blob/master/wiki_images/test.png)
