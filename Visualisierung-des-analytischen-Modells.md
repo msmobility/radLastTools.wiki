@@ -50,7 +50,7 @@ Das analytische Modell benötigt die folgenden Inputdateien, um die Berechnungen
 * "ds.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse S
 * "dm.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse M
 * "dl.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse L
-* "zones.zip" enthält die Shapefiles welche die räumliche Aufteilung des Gebiets in Zonen beschreibt
+* "zones.zip" enthält die Shapefiles, welche die räumliche Aufteilung des Gebiets in Zonen beschreiben
 
 ### Upload Vorgang
 
