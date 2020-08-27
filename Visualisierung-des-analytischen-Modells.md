@@ -4,9 +4,9 @@ Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung de
 
 <br>
 
-<center>
+<p align="center">
 <img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/navigation.png" width="500">
-</center>
+</p>
 
 <br>
 <br>
