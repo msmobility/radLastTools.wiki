@@ -20,6 +20,12 @@ Ziel des analytische Modells ist es, erste Anhaltspunkte dafür zu geben, unter 
 
 Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Modell die Kosten des jeweiligen Zustellungsmodus und wählt dann die kostengünstigste Option. Dafür benötigt das Tool Informationen über die Kostenparameter, den Zonen, Verteilzentren sowie der Paketnachfrage. Erstere können im Bereich der roten Box angepasst werden: 
 
-<img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/test.png" width="300">
+<br>
+
+<p align="center">
+<img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/cost_parameter.png" width="700">
+</p>
+
+<br>
 
 Sobald die Kostenparameter eingestellt wurden, klicken Sie bitte auf "Aktualisieren", um die optimalen Zustellungsmodi zu ermitteln. Nach wenigen Sekunden Berechnungszeit zeigt das Tool die neuen Zustellungsmodi sowie weitere Statistiken zu Kosten, Transportträgern, Nachfrage und Stau in den jeweiligen Reitern:
