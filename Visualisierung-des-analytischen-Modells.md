@@ -10,7 +10,7 @@ Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung de
 
 <br>
 
-Ziel des analytische Modells ist es eine erste Einschätzung zu geben, unter welchen Umständen eine (teilweise) Zustellung mit Lastenrädern rentabel ist. Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem werden Pakete anhand ihres Volumens einer der vier Paketklassen XS, S, M und L zugeordnet. Das Modell definiert nun fünf Zustellungsmodi mit Hilfe derer eine Zone beliefert werden kann:
+Ziel des analytischen Modells ist es eine erste Einschätzung zu geben, unter welchen Umständen eine (teilweise) Zustellung mit Lastenrädern rentabel ist. Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem werden Pakete anhand ihres Volumens einer der vier Paketklassen XS, S, M und L zugeordnet. Das Modell definiert nun fünf Zustellungsmodi mit Hilfe derer eine Zone beliefert werden kann:
 
 * Modus 1: Reine LKW Zustellung
 * Modus 2: Lastenrad für XS; LKW für S, M und L
@@ -56,7 +56,7 @@ Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochlad
 
 ## Upload Vorgang
 
-Um nutzerspezifische Inputdateien hochzuladen, klicken Sie bitte im Reiter "Datei Upload" auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
+Um nutzerspezifische Inputdateien hochzuladen, klicken Sie bitte im Reiter "Datei Upload" auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrere Dateien möglich).
 
 <br>
 
