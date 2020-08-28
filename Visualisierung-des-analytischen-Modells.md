@@ -38,7 +38,7 @@ Sobald die Kostenparameter eingestellt wurden, klicken Sie bitte auf "Aktualisie
 
 <br>
 
-Zum Start werden die Inputdaten geladen, welche sich in "radLastTools/mode_choice_visualizer/input/" befinden. Im Fall der aktuellen Implementierung sind das Beispieldaten für München. **Das Tool kann jedoch genauso für andere Gebiete benutzt werden,** indem der Nutzer eigene Inputdaten zu den Zonen, Verteilzentren sowie zur Paketnachfrage mittels Datei-Upload hochlädt.
+Zum Start werden die Inputdaten geladen, welche sich in "radLastTools/mode_choice_visualizer/input/" befinden. Im Fall der aktuellen Implementierung sind das Beispieldaten für München. **Das Tool kann jedoch genauso für andere Gebiete genutzt werden,** indem der Nutzer eigene Inputdaten zu den Zonen, Verteilzentren sowie zur Paketnachfrage mittels Datei-Upload hochlädt.
 
 # Datei-Upload
 
