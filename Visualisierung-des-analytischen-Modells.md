@@ -52,7 +52,7 @@ Das analytische Modell benötigt die folgenden Inputdateien, um die Berechnungen
 * "dl.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse L
 * "zones.zip" enthält die Shapefiles, welche die räumliche Aufteilung des Gebiets in Zonen beschreiben
 
-Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochladen und in welchem Format der Input vorliegen müssen. Einen Beispielsatz für gültige Inputdaten finden Sie unter:
+Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochladen und in welchem Format der Input vorliegen müssen. Einen Beispielsatz für gültige Inputdaten finden Sie unter https://github.com/msmobility/radLastTools/tree/master/mode_choice_visualizer/input.
 
 ### Upload Vorgang
 
@@ -78,7 +78,13 @@ Um die Shapefiles hochladen zu können, müssen diese in einem zip-Ordner zusamm
 
 #### distributionCenters.csv
 
-Diese Datei enthält alle notwendigen Informationen bezüglich der Verteilzentren. Sie besteht aus den vier Spalten "dcid", "dcName", "xcoord" und "ycoord".<br><br> Für jedes Verteilzentrum im Datensatz wird nun eine Reihe mit den jeweiligen Informationen angelegt. "dcid" ist hierbei eine vom Nutzer ausgewählte einzigartige Kennung für das Verteilzentrum, "dcName" eine Beschreibung des Verteilzentrums und "xcoord"/"ycoord" die dazugehörigen GPS-Koordinaten. **Achten Sie bei letzterem darauf, dass Sie einen Punkt anstelle des Kommas als Dezimaltrennzeichen verwenden.**<br><br>
+Diese Datei enthält alle notwendigen Informationen bezüglich der Verteilzentren. Sie besteht aus den vier Spalten "dcid", "dcName", "xcoord" und "ycoord". Im Folgenden ein Beispiel mit drei Verteilzentren:
+<br>
+<p align="center">
+<img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/dc.png" width="400">
+</p><br>
+
+Für jedes Verteilzentrum im Datensatz wird nun eine Reihe mit den jeweiligen Informationen angelegt. "dcid" ist hierbei eine vom Nutzer ausgewählte einzigartige Kennung für das Verteilzentrum, "dcName" eine Beschreibung des Verteilzentrums und "xcoord"/"ycoord" die dazugehörigen GPS-Koordinaten. **Achten Sie bei Letzterem darauf, dass Sie einen Punkt anstelle des Kommas als Dezimaltrennzeichen verwenden.** <br><br>
 Um diese Datei in Excel als .csv zu speichern, klicken Sie auf den Reiter "Datei" am oberen Bildschirmrand, klicken dann auf "Speichern unter" und wählen im Dropdown-Menü unterhalb des Dateinamens "CSV UTF-8 (durch Trennzeichen getrennt) (*.csv)".
 
 #### area.csv/congestion.csv
@@ -88,5 +94,8 @@ Die Dateien enthalten den Flächeninhalt in Quadratkilometer (area.csv) bzw. den
 #### dxs.csv/dx.csv/dm.csv/dl.csv
 
 Diese vier Dateien enthalten die Paketdichte (Pakete pro Quadratkilometer) für die jeweilige Paketklasse pro Zone und Verteilzentrum. Die Spalten stellen die Verteilzentren dar, die Reihen stehen für die Zonen. **Achten Sie bei den Spalten darauf, dass die gleichen "dcid"s verwendet werden wie in "distributionCenters.csv" definiert.**
-
+<br>
+<p align="center">
+<img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/den.png" width="200">
+</p><br>
 Eine Zelle gibt nun an, wie viele Pakete der Paketklasse pro Quadratkilometer vom Verteilzentrum zur jeweiligen Zone geliefert wurde. Falls das Verteilzentrum in einer Zone nicht aktiv war, setzen Sie den Wert gleich null. Achten Sie zudem auch wieder auf die gleiche Reihenfolge der Zonen wie in zones.zip angegeben und benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
