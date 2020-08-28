@@ -83,4 +83,10 @@ Um diese Datei in Excel als .csv zu speichern, klicken Sie auf den Reiter "Datei
 
 #### area.csv/congestion.csv
 
-Die Dateien enthalten den Flächeninhalt in Quadratkilometer (area.csv) bzw. den Staufaktor pro Zone (congestion.csv). Sie bestehen jeweils aus einer Spalte ("Fläche" bzw. "Stau"). Für jede Zone im betrachteten Gebiet wird der Spalte eine weitere Zelle mit dem jeweiligen Wert hinzugefügt. **Achten sie darauf die gleiche Reihenfolge der Zonen zu verwenden, wie sie in zones.zip angegeben ist. Ansonsten werden die Werte den falschen Zonen zugeordnet.** Benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
+Die Dateien enthalten den Flächeninhalt in Quadratkilometer (area.csv) bzw. den Staufaktor pro Zone (congestion.csv). Sie bestehen jeweils aus einer Spalte ("Fläche" bzw. "Stau"). Für jede Zone im betrachteten Gebiet wird der Spalte eine weitere Zelle mit dem jeweiligen Wert hinzugefügt. **Achten Sie darauf die gleiche Reihenfolge der Zonen zu verwenden, wie sie in zones.zip angegeben ist. Ansonsten werden die Werte den falschen Zonen zugeordnet.** Benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
+
+#### dxs.csv/dx.csv/dm.csv/dl.csv
+
+Diese vier Dateien enthalten die Paketdichte (Pakete pro Quadratkilometer) für die jeweilige Paketklasse pro Zone und Verteilzentrum. Die Spalten stellen die Verteilzentren dar, die Reihen stehen für die Zonen. **Achten Sie bei den Spalten darauf, dass die gleichen "dcid"s verwendet werden wie in "distributionCenters.csv" definiert.**
+
+Eine Zelle gibt nun an, wie viele Pakete der Paketklasse pro Quadratkilometer vom Verteilzentrum zur jeweiligen Zone geliefert wurde. Falls das Verteilzentrum in einer Zone nicht aktiv war, setzen Sie den Wert gleich null. Achten Sie zudem auch wieder auf die gleiche Reihenfolge der Zonen wie in zones.zip angegeben und benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
