@@ -10,7 +10,7 @@ Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung de
 
 <br>
 
-Ziel des analytische Modells ist es erste Anhaltspunkte dafür zu geben, unter welchen Umständen eine (teilweise) Zustellung mit Lastenrädern rentabel ist. Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem werden Pakete anhand ihres Volumens einer der vier Paketklassen XS, S, M und L zugeordnet. Das Modell definiert nun fünf Zustellungsmodi mit Hilfe derer eine Zone beliefert werden kann:
+Ziel des analytische Modells ist es eine erste Einschätzung zu geben, unter welchen Umständen eine (teilweise) Zustellung mit Lastenrädern rentabel ist. Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem werden Pakete anhand ihres Volumens einer der vier Paketklassen XS, S, M und L zugeordnet. Das Modell definiert nun fünf Zustellungsmodi mit Hilfe derer eine Zone beliefert werden kann:
 
 * Modus 1: Reine LKW Zustellung
 * Modus 2: Lastenrad für XS; LKW für S, M und L
@@ -18,7 +18,7 @@ Ziel des analytische Modells ist es erste Anhaltspunkte dafür zu geben, unter w
 * Modus 4: Lastenrad für XS, S und M; LKW für L
 * Modus 5: Reine Lastenrad Zustellung  
 
-Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Modell die Kosten des jeweiligen Zustellungsmodus und wählt dann die kostengünstigste Option. Dafür benötigt das Tool Informationen zu den Kostenparametern, den Zonen, den Verteilzentren sowie zur Paketnachfrage. Erstere können im Bereich der roten Box angepasst werden: 
+Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Modell die Kosten des jeweiligen Zustellungsmodus und wählt dann die kostengünstigste Option. Dafür benötigt das Tool Informationen zu Kostenparametern, Zonen, Verteilzentren sowie zur Paketnachfrage. Erstere können im Bereich der roten Box angepasst werden: 
 
 <br>
 
@@ -28,7 +28,7 @@ Für jede Zone, welche von einem Verteilzentrum beliefert wird, schätzt das Mod
 
 <br>
 
-Sobald die Kostenparameter eingestellt wurden, klicken Sie bitte auf "Aktualisieren", um die optimalen Zustellungsmodi zu ermitteln. Nach wenigen Sekunden Berechnungszeit zeigt das Tool die neuen Zustellungsmodi sowie weitere Statistiken zu Kosten, Transportträgern, Nachfrage und Stau in den jeweiligen Reitern:
+Sobald die Kostenparameter eingestellt wurden, klicken Sie bitte auf "Aktualisieren", um die optimalen Zustellungsmodi zu ermitteln. Nach wenigen Sekunden Berechnungszeit zeigt das Tool die neuen Zustellungsmodi sowie weitere Statistiken zu Kosten, Transportträgern, Nachfrage und Stau in den jeweiligen Reitern an:
 
 <br>
 
@@ -38,7 +38,7 @@ Sobald die Kostenparameter eingestellt wurden, klicken Sie bitte auf "Aktualisie
 
 <br>
 
-Zum Start werden die Inputdaten geladen, welche sich in "radLastTools/mode_choice_visualizer/input/" befinden. Im Fall der aktuellen Implementierung sind das Beispieldaten für München. **Das Tool kann jedoch genauso für andere Gebiete benutzt werden,** indem der Nutzer Inputdaten zu den Zonen, Verteilzentren sowie der Paketnachfrage mittels Datei-Upload hochlädt.
+Zum Start werden die Inputdaten geladen, welche sich in "radLastTools/mode_choice_visualizer/input/" befinden. Im Fall der aktuellen Implementierung sind das Beispieldaten für München. **Das Tool kann jedoch genauso für andere Gebiete benutzt werden,** indem der Nutzer eigene Inputdaten zu den Zonen, Verteilzentren sowie zur Paketnachfrage mittels Datei-Upload hochlädt.
 
 # Datei-Upload
 
@@ -52,11 +52,19 @@ Das analytische Modell benötigt die folgenden Inputdateien, um die Berechnungen
 * "dl.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse L
 * "zones.zip" enthält die Shapefiles, welche die räumliche Aufteilung des Gebiets in Zonen beschreiben
 
+Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochladen, in welchem Format der Input vorliegen müssen und zu guter Letzt wie Sie mittels Excel .csv-Dateien erstellen können. 
+
 ### Upload Vorgang
 
 Um die nutzerspezifischen Inputdateien hochzuladen, klicken Sie bitte im folgenden Reiter auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
 
+<br>
 
+<p align="center">
+<img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/upload.png" width="700">
+</p>
+
+<br>
 Daraufhin klicken Sie bitte auf "Upload bestätigen". Das Tool wird die Dateien prüfen und Ihnen sofort eine Rückmeldung geben. Liegen die Dateien im benötigten Format vor, erscheint die Meldung "Inputdateien konsistent". Wenn Sie nun im Reiter "Optimierung der Zustellung" erneut auf "Aktualisieren" klicken, wird die Ermittlung der Zustellungsmodi für die hochgeladenen Inputdateien durchgeführt.
 
 ### Dateiformate
