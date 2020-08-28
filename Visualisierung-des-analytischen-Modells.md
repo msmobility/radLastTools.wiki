@@ -56,7 +56,7 @@ Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochlad
 
 ### Upload Vorgang
 
-Um die nutzerspezifischen Inputdateien hochzuladen, klicken Sie bitte im folgenden Reiter auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
+Um nutzerspezifischen Inputdateien hochzuladen, klicken Sie bitte im folgenden Reiter auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
 
 <br>
 
@@ -74,7 +74,7 @@ Das Tool verwendet zwei Dateiformate: .csv-Dateien, um dem Modell Informationen 
 #### zones.zip
 
 Mit Hilfe der Shapefiles werden die vom Nutzer festgelegten Zonen auf einer Karte visualisiert. Die Shapefiles müssen mindestens die folgenden 4 Dateien enthalten: "zones.shp", "zones.shx", "zones.dbf" und "zones.prj" (achten Sie auch auf die korrekten Dateinamen).<br> <br>
-Um die Shapefiles hochladen zu können, müssen diese in einem zip-Ordner zusammengefasst werden. Dazu wählen Sie auf einem Windows PC einfach die obigen Dateien aus, klicken mittels Rechtsklick auf einer der vier ausgewählten Dateien, wählen im Menü das Feld "Senden an" und klicken auf "ZIP-komprimierter Ordner". In MacOS wählen Sie anstatt "Senden an" "4 Objekte komprimieren". Im selben Verzeichnis in dem auch die ausgewählten Dateien liegen wurde nun ein zip-Ordner mit der Endung .zip erstellt. Dieser muss nur noch in "zones.zip" umbenannt werden.
+Um die Shapefiles hochladen zu können, müssen diese in einem zip-Ordner zusammengefasst werden. Dazu wählen Sie auf einem Windows PC einfach die obigen Dateien aus, klicken mittels Rechtsklick auf einer der vier ausgewählten Dateien, wählen im Menü das Feld "Senden an" und klicken auf "ZIP-komprimierter Ordner". In MacOS wählen Sie anstatt "Senden an" "4 Objekte komprimieren". Im selben Verzeichnis, in dem auch die ausgewählten Dateien liegen, wurde nun ein zip-Ordner mit der Endung .zip erstellt. Dieser muss nur noch in "zones.zip" umbenannt werden.
 
 #### distributionCenters.csv
 
