@@ -1,4 +1,4 @@
-# Einführung zum Modell
+# Nutzung des Tools
 
 Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung der Zustellung. Um zu diesem Bereich des Tools zu gelangen, wählen Sie bitte den Reiter "Optimierung der Zustellung" am linken Rand des Bildschirms:
 
@@ -52,11 +52,11 @@ Das analytische Modell benötigt die folgenden Inputdateien, um die Berechnungen
 * "dl.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse L
 * "zones.zip" enthält die Shapefiles, welche die räumliche Aufteilung des Gebiets in Zonen beschreiben
 
-Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochladen und in welchem Format der Input vorliegen müssen. Einen Beispielsatz für gültige Inputdaten finden Sie unter https://github.com/msmobility/radLastTools/tree/master/mode_choice_visualizer/input.
+Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochladen und in welchem Format der Input vorliegen muss. Einen Beispielsatz für gültige Inputdaten finden Sie unter https://github.com/msmobility/radLastTools/tree/master/mode_choice_visualizer/input.
 
 ### Upload Vorgang
 
-Um nutzerspezifischen Inputdateien hochzuladen, klicken Sie bitte im folgenden Reiter auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
+Um nutzerspezifische Inputdateien hochzuladen, klicken Sie bitte im Reiter "Datei Upload" auf "Browse...". Daraufhin öffnet sich ein neues Dialogfenster, in welchem Sie die gewünschten Dateien auf Ihrem lokalen Rechner auswählen können (pro Upload mehrer Dateien möglich).
 
 <br>
 
@@ -65,7 +65,7 @@ Um nutzerspezifischen Inputdateien hochzuladen, klicken Sie bitte im folgenden R
 </p>
 
 <br>
-Daraufhin klicken Sie bitte auf "Upload bestätigen". Das Tool wird die Dateien prüfen und Ihnen sofort eine Rückmeldung geben. Liegen die Dateien im benötigten Format vor, erscheint die Meldung "Inputdateien konsistent". Wenn Sie nun im Reiter "Optimierung der Zustellung" erneut auf "Aktualisieren" klicken, wird die Ermittlung der Zustellungsmodi für die hochgeladenen Inputdateien durchgeführt.
+Daraufhin klicken Sie bitte auf "Upload bestätigen". Das Tool wird die Dateien prüfen und Ihnen sofort Rückmeldung geben. Liegen die Dateien im benötigten Format vor, erscheint die Meldung "Inputdateien konsistent". Wenn Sie nun im Reiter "Optimierung der Zustellung" erneut auf "Aktualisieren" klicken, wird die Ermittlung der Zustellungsmodi für die hochgeladenen Inputdateien durchgeführt.
 
 ### Dateiformate
 
@@ -89,7 +89,7 @@ Um diese Datei in Excel als .csv zu speichern, klicken Sie auf den Reiter "Datei
 
 #### area.csv/congestion.csv
 
-Die Dateien enthalten den Flächeninhalt in Quadratkilometer (area.csv) bzw. den Staufaktor pro Zone (congestion.csv). Sie bestehen jeweils aus einer Spalte ("Fläche" bzw. "Stau"). Für jede Zone im betrachteten Gebiet wird der Spalte eine weitere Zelle mit dem jeweiligen Wert hinzugefügt. **Achten Sie darauf die gleiche Reihenfolge der Zonen zu verwenden, wie sie in zones.zip angegeben ist. Ansonsten werden die Werte den falschen Zonen zugeordnet.** Benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
+Die Dateien enthalten den Flächeninhalt in Quadratkilometer (area.csv) bzw. den Staufaktor pro Zone (congestion.csv). Sie bestehen jeweils aus einer Spalte ("Fläche" bzw. "Stau"). Für jede Zone im betrachteten Gebiet wird der Spalte eine weitere Zelle mit dem jeweiligen Wert hinzugefügt. **Achten Sie darauf die gleiche Reihenfolge der Zonen zu verwenden wie in zones.zip vorgegeben. Ansonsten werden die Werte den falschen Zonen zugeordnet.** Benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
 
 #### dxs.csv/dx.csv/dm.csv/dl.csv
 
@@ -98,4 +98,4 @@ Diese vier Dateien enthalten die Paketdichte (Pakete pro Quadratkilometer) für 
 <p align="center">
 <img src="https://github.com/msmobility/radLastTools/blob/master/wiki_images/den.png" width="200">
 </p><br>
-Eine Zelle gibt nun an, wie viele Pakete der Paketklasse pro Quadratkilometer vom Verteilzentrum zur jeweiligen Zone geliefert wurde. Falls das Verteilzentrum in einer Zone nicht aktiv war, setzen Sie den Wert gleich null. Achten Sie zudem auch wieder auf die gleiche Reihenfolge der Zonen wie in zones.zip angegeben und benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
+Eine Zelle gibt nun an, wie viele Pakete der Paketklasse pro Quadratkilometer vom Verteilzentrum zur jeweiligen Zone geliefert wurde. Falls das Verteilzentrum in einer Zone nicht aktiv war, setzen Sie den Wert gleich null. Achten Sie zudem auch wieder auf die gleiche Reihenfolge der Zonen wie in zones.zip vorgegeben und benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
