@@ -69,4 +69,13 @@ Daraufhin klicken Sie bitte auf "Upload bestätigen". Das Tool wird die Dateien 
 
 ### Dateiformate
 
-Die räumliche Aufteilung des Gebiets in Zonen geschieht mit Hilfe von Shapefiles
+Das Tool verwendet zwei Dateiformate: .csv-Dateien, um dem Modell Informationen zur Zonengröße, Paketnachfrage und zur Stausituation als Zahlenwerte zu übergeben, sowie Shapefiles, welche die räumliche Aufteilung des Gebiets in Zonen definieren.
+
+#### zones.zip
+
+Mit Hilfe der Shapefiles werden die vom Nutzer festgelegten Zonen auf einer Karte visualisiert. Die Shapefiles müssen mindestens die folgenden 4 Dateien enthalten: "zones.shp", "zones.shx", "zones.dbf" und "zones.prj" (achten Sie auch auf die korrekten Dateinamen).<br> <br>
+Um die Shapefiles hochladen zu können, müssen diese in einem zip-Ordner zusammengefasst werden. Dazu wählen Sie auf einem Windows PC einfach die obigen Dateien aus, klicken mittels Rechtsklick auf einer der vier ausgewählten Dateien, wählen im Menü das Feld "Senden an" und klicken auf "ZIP-komprimierter Ordner". In MacOS wählen Sie anstatt "Senden an" "4 Objekte komprimieren". Im selben Verzeichnis in dem auch die ausgewählten Dateien liegen wurde nun ein zip-Ordner mit der Endung .zip erstellt. Dieser muss nur noch in "zones.zip" umbenannt werden.
+
+#### distributionCenters.csv
+
+Diese Datei enthält alle notwendigen Informationen bezüglich der Verteilzentren. Sie besteht aus den vier Spalten "dcid", "dcName", "xcoord" und "ycoord". Für jedes Verteilzentrum im Datensatz wird nun eine Reihe mit den jeweiligen Informationen angelegt. "dcid" ist hierbei eine vom Nutzer ausgewählte einzigartige Kennung, um das Verteilzentrum zu Identifizieren, "dcName" eine Beschreibung des Verteilzentrum und "xcoord"/"ycoord" die dazugehörigen GPS-Koordinaten. **Achten Sie bei letzterem darauf, dass die den Punkt anstelle des Kommas als Dezimaltrennzeichen verwenden.**
