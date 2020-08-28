@@ -52,7 +52,7 @@ Das analytische Modell benötigt die folgenden Inputdateien, um die Berechnungen
 * "dl.csv" enthält die Paketdichten pro Zone und Verteilzentrum für Paketklasse L
 * "zones.zip" enthält die Shapefiles, welche die räumliche Aufteilung des Gebiets in Zonen beschreiben
 
-Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochladen, in welchem Format der Input vorliegen müssen und zu guter Letzt wie Sie mittels Excel .csv-Dateien erstellen können. 
+Im Folgenden wird Ihnen vorgestellt, wie Sie Dateien innerhalb des Tools hochladen und in welchem Format der Input vorliegen müssen. Einen Beispielsatz für gültige Inputdaten finden Sie unter:
 
 ### Upload Vorgang
 
@@ -78,4 +78,9 @@ Um die Shapefiles hochladen zu können, müssen diese in einem zip-Ordner zusamm
 
 #### distributionCenters.csv
 
-Diese Datei enthält alle notwendigen Informationen bezüglich der Verteilzentren. Sie besteht aus den vier Spalten "dcid", "dcName", "xcoord" und "ycoord".<br><br> Für jedes Verteilzentrum im Datensatz wird nun eine Reihe mit den jeweiligen Informationen angelegt. "dcid" ist hierbei eine vom Nutzer ausgewählte einzigartige Kennung für das Verteilzentrum, "dcName" eine Beschreibung des Verteilzentrums und "xcoord"/"ycoord" die dazugehörigen GPS-Koordinaten. **Achten Sie bei letzterem darauf, dass Sie einen Punkt anstelle des Kommas als Dezimaltrennzeichen verwenden.**
+Diese Datei enthält alle notwendigen Informationen bezüglich der Verteilzentren. Sie besteht aus den vier Spalten "dcid", "dcName", "xcoord" und "ycoord".<br><br> Für jedes Verteilzentrum im Datensatz wird nun eine Reihe mit den jeweiligen Informationen angelegt. "dcid" ist hierbei eine vom Nutzer ausgewählte einzigartige Kennung für das Verteilzentrum, "dcName" eine Beschreibung des Verteilzentrums und "xcoord"/"ycoord" die dazugehörigen GPS-Koordinaten. **Achten Sie bei letzterem darauf, dass Sie einen Punkt anstelle des Kommas als Dezimaltrennzeichen verwenden.**<br><br>
+Um diese Datei in Excel als .csv zu speichern, klicken Sie auf den Reiter "Datei" am oberen Bildschirmrand, klicken dann auf "Speichern unter" und wählen im Dropdown-Menü unterhalb des Dateinamens "CSV UTF-8 (durch Trennzeichen getrennt) (*.csv)".
+
+#### area.csv/congestion.csv
+
+Die Dateien enthalten den Flächeninhalt in Quadratkilometer (area.csv) bzw. den Staufaktor pro Zone (congestion.csv). Sie bestehen jeweils aus einer Spalte ("Fläche" bzw. "Stau"). Für jede Zone im betrachteten Gebiet wird der Spalte eine weitere Zelle mit dem jeweiligen Wert hinzugefügt. **Achten sie darauf die gleiche Reihenfolge der Zonen zu verwenden, wie sie in zones.zip angegeben ist. Ansonsten werden die Werte den falschen Zonen zugeordnet.** Benutzen Sie auch hier bei Dezimalzahlen den Punkt als Dezimaltrennzeichen.
