@@ -1,4 +1,4 @@
-Herzlich Willkommen im radLastTools wiki!
+Herzlich Willkommen im radLastTools Wiki!
 
 Diese Seite enthält Gebrauchsanweisungen sowie eine Installationsanleitung für die radLastTools:
 * Tool zur [Visualisierung des Simulationmodels](https://github.com/msmobility/radLastTools/wiki/Visualize-simulation-model-results)
