@@ -10,7 +10,14 @@ Das Tool visualisiert die Ergebnisse des analytischen Modells zur Optimierung de
 
 <br>
 
-Ziel des analytischen Modells ist es eine erste Einschätzung zu geben, unter welchen Umständen eine (teilweise) Zustellung mit Lastenrädern rentabel ist. Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem werden Pakete anhand ihres Volumens einer der vier Paketklassen XS, S, M und L zugeordnet. Das Modell definiert nun fünf Zustellungsmodi mit Hilfe derer eine Zone beliefert werden kann:
+Ziel des analytischen Modells ist es eine erste Einschätzung zu geben, unter welchen Umständen eine (teilweise) Zustellung mit Lastenrädern rentabel ist. Dabei wird das betrachtete Gebiet in verschiedene Zonen unterteilt. Außerdem werden Pakete anhand ihres Gewichts einer der vier Paketklassen XS, S, M und L zugeordnet:
+
+* Paketklasse XS: bis einschließlich 1 kg
+* Paketklasse S: ab 1 kg bis einschließlich 2 kg
+* Paketklasse M: ab 2 kg bis einschließlich 5 kg
+* Paketklasse L: ab 5 kg
+
+Das Modell definiert nun fünf Zustellungsmodi mit Hilfe derer eine Zone beliefert werden kann:
 
 * Modus 1: Reine LKW Zustellung
 * Modus 2: Lastenrad für XS; LKW für S, M und L
