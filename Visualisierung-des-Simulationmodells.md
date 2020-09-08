@@ -1,5 +1,9 @@
-The tool is used to visualize the results of the simulations produced by the model FOCA (https://github.com/msmobility/foca). To access to this tool, you have to click on “Simulation model analysis”. 
-After that, the second-to-left sidebar shows the list of selected case studies. Please mark the checkboxes of the case study that you want to visualize and click on “Update” to visualize the results. 
+Das Hauptziel dieser Anwendung ist die Analyse von bereits simulierten Szenarien. Die Szenarien werden mit dem Modell FOCA simuliert (https://github.com/msmobility/foca). Nachdem man in der linken Spalte auf die Schaltfläche "Ergebnisse des Simulationsmodells" geklickt hat, gelangt man zur Anwendung.  
+
+
+
+Die Spalte "Verfügbare Szenarien" enthält eine Liste der bereits simulierten Szenarien. Einzelheiten zum Setting dieser Szenarien sind im Abschnitt Fallstudien definiert. Der Benutzer kann nun beliebig viele Szenarien auswählen, um die Ergebnisse nach verschiedenen Indikatoren zu vergleichen. Ein Klick auf die Schaltfläche "Aktualisieren" zeigt die Ergebnisse im zentralen Panel an. 
+ 
 
 Once the results are loaded, you can navigate in the following tabs: 
 Parcels
