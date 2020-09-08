@@ -16,3 +16,11 @@ Das zentrale Panel enthält verschiedene Registerkarten (siehe Abbildung unten),
 <br>
 
 Die folgenden Indikatoren werden angegeben:
+* Anzahl der Pakete nach Marktsegment und Zustellart
+* Anzahl der Touren
+* Zurückgelegte Fahrzeugkilometer
+* Gesamtfahrzeit
+* Emissionen
+* Kosten
+* Einzugsgebiet des Verteilungszentrums(Karte)
+* Nachfragedichte (Karte)
