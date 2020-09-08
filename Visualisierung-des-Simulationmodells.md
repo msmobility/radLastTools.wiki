@@ -1,6 +1,6 @@
 Das Hauptziel dieser Anwendung ist die Analyse von bereits simulierten Szenarien. Die Szenarien werden mit dem Modell FOCA simuliert (https://github.com/msmobility/foca). Nachdem man in der linken Spalte auf die Schaltfläche "Ergebnisse des Simulationsmodells" geklickt hat, gelangt man zur Anwendung.  
 
-
+![Anwendung starten und Szenarien auswählen](https://github.com/msmobility/radLastTools/blob/master/wiki_images/start_foca_results_tool.JPG)
 
 Die Spalte "Verfügbare Szenarien" enthält eine Liste der bereits simulierten Szenarien. Einzelheiten zum Setting dieser Szenarien sind im Abschnitt Fallstudien definiert. Der Benutzer kann nun beliebig viele Szenarien auswählen, um die Ergebnisse nach verschiedenen Indikatoren zu vergleichen. Ein Klick auf die Schaltfläche "Aktualisieren" zeigt die Ergebnisse im zentralen Panel an. 
  
